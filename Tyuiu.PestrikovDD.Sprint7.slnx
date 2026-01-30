@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Tyuiu.PestrikovDD.Sprint7.Lib/Tyuiu.PestrikovDD.Sprint7.Lib.csproj" />
+  <Project Path="Tyuiu.PestrikovDD.Sprint7.Test/Tyuiu.PestrikovDD.Sprint7.Test.csproj" />
+  <Project Path="Tyuiu.PestrikovDD.Sprint7/Tyuiu.PestrikovDD.Sprint7.csproj" />
+</Solution>
