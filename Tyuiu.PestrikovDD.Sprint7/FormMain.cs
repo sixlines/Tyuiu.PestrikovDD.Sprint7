@@ -56,13 +56,13 @@ namespace Tyuiu.PestrikovDD.Sprint7
 
         private void RefreshDataGrid()
         {
-            if (dataService == null || dataGridViewProducts == null) return;
+            if (dataService == null || dataGridViewProducts_PDD == null) return;
 
-            dataGridViewProducts.Rows.Clear();
+            dataGridViewProducts_PDD.Rows.Clear();
 
             foreach (var product in dataService.GetAllProducts())
             {
-                dataGridViewProducts.Rows.Add(
+                dataGridViewProducts_PDD.Rows.Add(
                     product.ProductCode,
                     product.ProductName,
                     product.QuantityInStock,
@@ -188,11 +188,11 @@ namespace Tyuiu.PestrikovDD.Sprint7
 
         private void EditProduct()
         {
-            if (dataGridViewProducts == null || dataService == null) return;
+            if (dataGridViewProducts_PDD == null || dataService == null) return;
 
-            if (dataGridViewProducts.SelectedRows.Count > 0)
+            if (dataGridViewProducts_PDD.SelectedRows.Count > 0)
             {
-                int index = dataGridViewProducts.SelectedRows[0].Index;
+                int index = dataGridViewProducts_PDD.SelectedRows[0].Index;
                 var product = dataService.GetProduct(index);
                 ShowProductDialog(product, index);
             }
@@ -204,14 +204,14 @@ namespace Tyuiu.PestrikovDD.Sprint7
 
         private void DeleteProduct()
         {
-            if (dataGridViewProducts == null || dataService == null) return;
+            if (dataGridViewProducts_PDD == null || dataService == null) return;
 
-            if (dataGridViewProducts.SelectedRows.Count > 0)
+            if (dataGridViewProducts_PDD.SelectedRows.Count > 0)
             {
                 if (MessageBox.Show("Удалить товар?", "Подтверждение",
                     MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
-                    int index = dataGridViewProducts.SelectedRows[0].Index;
+                    int index = dataGridViewProducts_PDD.SelectedRows[0].Index;
                     dataService.DeleteProduct(index);
                     RefreshDataGrid();
                     if (statusLabelInfo != null)
@@ -226,18 +226,18 @@ namespace Tyuiu.PestrikovDD.Sprint7
 
         private void SearchProducts()
         {
-            if (dataService == null || dataGridViewProducts == null) return;
+            if (dataService == null || dataGridViewProducts_PDD == null) return;
 
             string keyword = Microsoft.VisualBasic.Interaction.InputBox("Поиск товаров:", "Поиск", "");
 
             if (!string.IsNullOrEmpty(keyword))
             {
                 var results = dataService.SearchProducts(keyword);
-                dataGridViewProducts.Rows.Clear();
+                dataGridViewProducts_PDD.Rows.Clear();
 
                 foreach (var product in results)
                 {
-                    dataGridViewProducts.Rows.Add(
+                    dataGridViewProducts_PDD.Rows.Add(
                         product.ProductCode,
                         product.ProductName,
                         product.QuantityInStock,
@@ -253,14 +253,14 @@ namespace Tyuiu.PestrikovDD.Sprint7
 
         private void SortProducts()
         {
-            if (dataService == null || dataGridViewProducts == null) return;
+            if (dataService == null || dataGridViewProducts_PDD == null) return;
 
             var sorted = dataService.SortProducts(true);
-            dataGridViewProducts.Rows.Clear();
+            dataGridViewProducts_PDD.Rows.Clear();
 
             foreach (var product in sorted)
             {
-                dataGridViewProducts.Rows.Add(
+                dataGridViewProducts_PDD.Rows.Add(
                     product.ProductCode,
                     product.ProductName,
                     product.QuantityInStock,

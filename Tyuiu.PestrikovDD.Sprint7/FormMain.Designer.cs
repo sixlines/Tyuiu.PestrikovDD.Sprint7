@@ -15,440 +15,421 @@
 
         private void InitializeComponent()
         {
-            this.menuStrip = new System.Windows.Forms.MenuStrip();
-            this.fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuOpen = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuSave = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            this.menuExit = new System.Windows.Forms.ToolStripMenuItem();
-            this.productsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuAdd = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuEdit = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuDelete = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
-            this.menuSearch = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuSort = new System.Windows.Forms.ToolStripMenuItem();
-            this.statsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuStats = new System.Windows.Forms.ToolStripMenuItem();
-            this.helpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuAbout = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuGuide = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStrip = new System.Windows.Forms.ToolStrip();
-            this.btnOpen = new System.Windows.Forms.ToolStripButton();
-            this.btnSave = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
-            this.btnAdd = new System.Windows.Forms.ToolStripButton();
-            this.btnEdit = new System.Windows.Forms.ToolStripButton();
-            this.btnDelete = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
-            this.btnSearch = new System.Windows.Forms.ToolStripButton();
-            this.btnSort = new System.Windows.Forms.ToolStripButton();
-            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
-            this.btnStats = new System.Windows.Forms.ToolStripButton();
-            this.dataGridViewProducts = new System.Windows.Forms.DataGridView();
-            this.colCode = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colQuantity = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colPrice = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colDesc = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.statusStrip = new System.Windows.Forms.StatusStrip();
-            this.statusLabelInfo = new System.Windows.Forms.ToolStripStatusLabel();
-            this.statusLabelStats = new System.Windows.Forms.ToolStripStatusLabel();
-            this.menuStrip.SuspendLayout();
-            this.toolStrip.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewProducts)).BeginInit();
-            this.statusStrip.SuspendLayout();
-            this.SuspendLayout();
+            menuStrip = new MenuStrip();
+            fileToolStripMenuItem_PDD = new ToolStripMenuItem();
+            menuOpen_PDD = new ToolStripMenuItem();
+            menuSave_PDD = new ToolStripMenuItem();
+            toolStripSeparator1 = new ToolStripSeparator();
+            menuExit_PDD = new ToolStripMenuItem();
+            productsToolStripMenuItem_PDD = new ToolStripMenuItem();
+            menuAdd_PDD = new ToolStripMenuItem();
+            menuEdit_PDD = new ToolStripMenuItem();
+            menuDelete_PDD = new ToolStripMenuItem();
+            toolStripSeparator2 = new ToolStripSeparator();
+            menuSearch_PDD = new ToolStripMenuItem();
+            menuSort_PDD = new ToolStripMenuItem();
+            statsToolStripMenuItem_PDD = new ToolStripMenuItem();
+            menuStats_PDD = new ToolStripMenuItem();
+            helpToolStripMenuItem_PDD = new ToolStripMenuItem();
+            menuAbout_PDD = new ToolStripMenuItem();
+            menuGuide_PDD = new ToolStripMenuItem();
+            toolStrip = new ToolStrip();
+            btnOpen_PDD = new ToolStripButton();
+            btnSave_PDD = new ToolStripButton();
+            toolStripSeparator3 = new ToolStripSeparator();
+            btnAdd_PDD = new ToolStripButton();
+            btnEdit_PDD = new ToolStripButton();
+            btnDelete_PDD = new ToolStripButton();
+            toolStripSeparator4 = new ToolStripSeparator();
+            btnSearch_PDD = new ToolStripButton();
+            btnSort_PDD = new ToolStripButton();
+            toolStripSeparator5 = new ToolStripSeparator();
+            btnStats_PDD = new ToolStripButton();
+            dataGridViewProducts_PDD = new DataGridView();
+            colCode = new DataGridViewTextBoxColumn();
+            colName = new DataGridViewTextBoxColumn();
+            colQuantity = new DataGridViewTextBoxColumn();
+            colPrice = new DataGridViewTextBoxColumn();
+            colDesc = new DataGridViewTextBoxColumn();
+            statusStrip = new StatusStrip();
+            statusLabelInfo = new ToolStripStatusLabel();
+            statusLabelStats = new ToolStripStatusLabel();
+            menuStrip.SuspendLayout();
+            toolStrip.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewProducts_PDD).BeginInit();
+            statusStrip.SuspendLayout();
+            SuspendLayout();
             // 
             // menuStrip
             // 
-            this.menuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.fileToolStripMenuItem,
-            this.productsToolStripMenuItem,
-            this.statsToolStripMenuItem,
-            this.helpToolStripMenuItem});
-            this.menuStrip.Location = new System.Drawing.Point(0, 0);
-            this.menuStrip.Name = "menuStrip";
-            this.menuStrip.Size = new System.Drawing.Size(1000, 24);
-            this.menuStrip.TabIndex = 0;
-            this.menuStrip.Text = "menuStrip1";
+            menuStrip.BackColor = SystemColors.Control;
+            menuStrip.ImageScalingSize = new Size(20, 20);
+            menuStrip.Items.AddRange(new ToolStripItem[] { fileToolStripMenuItem_PDD, productsToolStripMenuItem_PDD, statsToolStripMenuItem_PDD, helpToolStripMenuItem_PDD });
+            menuStrip.Location = new Point(0, 0);
+            menuStrip.Name = "menuStrip";
+            menuStrip.Padding = new Padding(8, 3, 0, 3);
+            menuStrip.Size = new Size(1333, 30);
+            menuStrip.TabIndex = 0;
+            menuStrip.Text = "menuStrip1";
             // 
-            // fileToolStripMenuItem
+            // fileToolStripMenuItem_PDD
             // 
-            this.fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.menuOpen,
-            this.menuSave,
-            this.toolStripSeparator1,
-            this.menuExit});
-            this.fileToolStripMenuItem.Name = "fileToolStripMenuItem";
-            this.fileToolStripMenuItem.Size = new System.Drawing.Size(48, 20);
-            this.fileToolStripMenuItem.Text = "Файл";
+            fileToolStripMenuItem_PDD.DropDownItems.AddRange(new ToolStripItem[] { menuOpen_PDD, menuSave_PDD, toolStripSeparator1, menuExit_PDD });
+            fileToolStripMenuItem_PDD.Name = "fileToolStripMenuItem_PDD";
+            fileToolStripMenuItem_PDD.Size = new Size(59, 24);
+            fileToolStripMenuItem_PDD.Text = "Файл";
             // 
-            // menuOpen
+            // menuOpen_PDD
             // 
-            this.menuOpen.Name = "menuOpen";
-            this.menuOpen.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.O)));
-            this.menuOpen.Size = new System.Drawing.Size(180, 22);
-            this.menuOpen.Text = "Открыть CSV";
-            this.menuOpen.Click += new System.EventHandler(this.MenuOpen_Click);
+            menuOpen_PDD.Name = "menuOpen_PDD";
+            menuOpen_PDD.ShortcutKeys = Keys.Control | Keys.O;
+            menuOpen_PDD.Size = new Size(246, 26);
+            menuOpen_PDD.Text = "Открыть CSV";
+            menuOpen_PDD.Click += MenuOpen_Click;
             // 
-            // menuSave
+            // menuSave_PDD
             // 
-            this.menuSave.Name = "menuSave";
-            this.menuSave.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.S)));
-            this.menuSave.Size = new System.Drawing.Size(180, 22);
-            this.menuSave.Text = "Сохранить CSV";
-            this.menuSave.Click += new System.EventHandler(this.MenuSave_Click);
+            menuSave_PDD.Name = "menuSave_PDD";
+            menuSave_PDD.ShortcutKeys = Keys.Control | Keys.S;
+            menuSave_PDD.Size = new Size(246, 26);
+            menuSave_PDD.Text = "Сохранить CSV";
+            menuSave_PDD.Click += MenuSave_Click;
             // 
             // toolStripSeparator1
             // 
-            this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(177, 6);
+            toolStripSeparator1.Name = "toolStripSeparator1";
+            toolStripSeparator1.Size = new Size(243, 6);
             // 
-            // menuExit
+            // menuExit_PDD
             // 
-            this.menuExit.Name = "menuExit";
-            this.menuExit.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Alt | System.Windows.Forms.Keys.F4)));
-            this.menuExit.Size = new System.Drawing.Size(180, 22);
-            this.menuExit.Text = "Выход";
-            this.menuExit.Click += new System.EventHandler(this.MenuExit_Click);
+            menuExit_PDD.Name = "menuExit_PDD";
+            menuExit_PDD.ShortcutKeys = Keys.Alt | Keys.F4;
+            menuExit_PDD.Size = new Size(246, 26);
+            menuExit_PDD.Text = "Выход";
+            menuExit_PDD.Click += MenuExit_Click;
             // 
-            // productsToolStripMenuItem
+            // productsToolStripMenuItem_PDD
             // 
-            this.productsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.menuAdd,
-            this.menuEdit,
-            this.menuDelete,
-            this.toolStripSeparator2,
-            this.menuSearch,
-            this.menuSort});
-            this.productsToolStripMenuItem.Name = "productsToolStripMenuItem";
-            this.productsToolStripMenuItem.Size = new System.Drawing.Size(63, 20);
-            this.productsToolStripMenuItem.Text = "Товары";
+            productsToolStripMenuItem_PDD.DropDownItems.AddRange(new ToolStripItem[] { menuAdd_PDD, menuEdit_PDD, menuDelete_PDD, toolStripSeparator2, menuSearch_PDD, menuSort_PDD });
+            productsToolStripMenuItem_PDD.Name = "productsToolStripMenuItem_PDD";
+            productsToolStripMenuItem_PDD.Size = new Size(76, 24);
+            productsToolStripMenuItem_PDD.Text = "Товары";
             // 
-            // menuAdd
+            // menuAdd_PDD
             // 
-            this.menuAdd.Name = "menuAdd";
-            this.menuAdd.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.N)));
-            this.menuAdd.Size = new System.Drawing.Size(180, 22);
-            this.menuAdd.Text = "Добавить товар";
-            this.menuAdd.Click += new System.EventHandler(this.MenuAdd_Click);
+            menuAdd_PDD.Name = "menuAdd_PDD";
+            menuAdd_PDD.ShortcutKeys = Keys.Control | Keys.N;
+            menuAdd_PDD.Size = new Size(256, 26);
+            menuAdd_PDD.Text = "Добавить товар";
+            menuAdd_PDD.Click += MenuAdd_Click;
             // 
-            // menuEdit
+            // menuEdit_PDD
             // 
-            this.menuEdit.Name = "menuEdit";
-            this.menuEdit.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.E)));
-            this.menuEdit.Size = new System.Drawing.Size(180, 22);
-            this.menuEdit.Text = "Редактировать";
-            this.menuEdit.Click += new System.EventHandler(this.MenuEdit_Click);
+            menuEdit_PDD.Name = "menuEdit_PDD";
+            menuEdit_PDD.ShortcutKeys = Keys.Control | Keys.E;
+            menuEdit_PDD.Size = new Size(256, 26);
+            menuEdit_PDD.Text = "Редактировать";
+            menuEdit_PDD.Click += MenuEdit_Click;
             // 
-            // menuDelete
+            // menuDelete_PDD
             // 
-            this.menuDelete.Name = "menuDelete";
-            this.menuDelete.ShortcutKeys = System.Windows.Forms.Keys.Delete;
-            this.menuDelete.Size = new System.Drawing.Size(180, 22);
-            this.menuDelete.Text = "Удалить";
-            this.menuDelete.Click += new System.EventHandler(this.MenuDelete_Click);
+            menuDelete_PDD.Name = "menuDelete_PDD";
+            menuDelete_PDD.ShortcutKeys = Keys.Delete;
+            menuDelete_PDD.Size = new Size(256, 26);
+            menuDelete_PDD.Text = "Удалить";
+            menuDelete_PDD.Click += MenuDelete_Click;
             // 
             // toolStripSeparator2
             // 
-            this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(177, 6);
+            toolStripSeparator2.Name = "toolStripSeparator2";
+            toolStripSeparator2.Size = new Size(253, 6);
             // 
-            // menuSearch
+            // menuSearch_PDD
             // 
-            this.menuSearch.Name = "menuSearch";
-            this.menuSearch.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F)));
-            this.menuSearch.Size = new System.Drawing.Size(180, 22);
-            this.menuSearch.Text = "Поиск";
-            this.menuSearch.Click += new System.EventHandler(this.MenuSearch_Click);
+            menuSearch_PDD.Name = "menuSearch_PDD";
+            menuSearch_PDD.ShortcutKeys = Keys.Control | Keys.F;
+            menuSearch_PDD.Size = new Size(256, 26);
+            menuSearch_PDD.Text = "Поиск";
+            menuSearch_PDD.Click += MenuSearch_Click;
             // 
-            // menuSort
+            // menuSort_PDD
             // 
-            this.menuSort.Name = "menuSort";
-            this.menuSort.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.T)));
-            this.menuSort.Size = new System.Drawing.Size(180, 22);
-            this.menuSort.Text = "Сортировка";
-            this.menuSort.Click += new System.EventHandler(this.MenuSort_Click);
+            menuSort_PDD.Name = "menuSort_PDD";
+            menuSort_PDD.ShortcutKeys = Keys.Control | Keys.T;
+            menuSort_PDD.Size = new Size(256, 26);
+            menuSort_PDD.Text = "Сортировка";
+            menuSort_PDD.Click += MenuSort_Click;
             // 
-            // statsToolStripMenuItem
+            // statsToolStripMenuItem_PDD
             // 
-            this.statsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.menuStats});
-            this.statsToolStripMenuItem.Name = "statsToolStripMenuItem";
-            this.statsToolStripMenuItem.Size = new System.Drawing.Size(82, 20);
-            this.statsToolStripMenuItem.Text = "Статистика";
+            statsToolStripMenuItem_PDD.DropDownItems.AddRange(new ToolStripItem[] { menuStats_PDD });
+            statsToolStripMenuItem_PDD.Name = "statsToolStripMenuItem_PDD";
+            statsToolStripMenuItem_PDD.Size = new Size(98, 24);
+            statsToolStripMenuItem_PDD.Text = "Статистика";
             // 
-            // menuStats
+            // menuStats_PDD
             // 
-            this.menuStats.Name = "menuStats";
-            this.menuStats.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.I)));
-            this.menuStats.Size = new System.Drawing.Size(180, 22);
-            this.menuStats.Text = "Статистика";
-            this.menuStats.Click += new System.EventHandler(this.MenuStats_Click);
+            menuStats_PDD.Name = "menuStats_PDD";
+            menuStats_PDD.ShortcutKeys = Keys.Control | Keys.I;
+            menuStats_PDD.Size = new Size(213, 26);
+            menuStats_PDD.Text = "Статистика";
+            menuStats_PDD.Click += MenuStats_Click;
             // 
-            // helpToolStripMenuItem
+            // helpToolStripMenuItem_PDD
             // 
-            this.helpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.menuAbout,
-            this.menuGuide});
-            this.helpToolStripMenuItem.Name = "helpToolStripMenuItem";
-            this.helpToolStripMenuItem.Size = new System.Drawing.Size(65, 20);
-            this.helpToolStripMenuItem.Text = "Справка";
+            helpToolStripMenuItem_PDD.DropDownItems.AddRange(new ToolStripItem[] { menuAbout_PDD, menuGuide_PDD });
+            helpToolStripMenuItem_PDD.Name = "helpToolStripMenuItem_PDD";
+            helpToolStripMenuItem_PDD.Size = new Size(81, 24);
+            helpToolStripMenuItem_PDD.Text = "Справка";
             // 
-            // menuAbout
+            // menuAbout_PDD
             // 
-            this.menuAbout.Name = "menuAbout";
-            this.menuAbout.ShortcutKeys = System.Windows.Forms.Keys.F1;
-            this.menuAbout.Size = new System.Drawing.Size(180, 22);
-            this.menuAbout.Text = "О программе";
-            this.menuAbout.Click += new System.EventHandler(this.MenuAbout_Click);
+            menuAbout_PDD.Name = "menuAbout_PDD";
+            menuAbout_PDD.ShortcutKeys = Keys.F1;
+            menuAbout_PDD.Size = new Size(211, 26);
+            menuAbout_PDD.Text = "О программе";
+            menuAbout_PDD.Click += MenuAbout_Click;
             // 
-            // menuGuide
+            // menuGuide_PDD
             // 
-            this.menuGuide.Name = "menuGuide";
-            this.menuGuide.Size = new System.Drawing.Size(180, 22);
-            this.menuGuide.Text = "Руководство";
-            this.menuGuide.Click += new System.EventHandler(this.MenuGuide_Click);
+            menuGuide_PDD.Name = "menuGuide_PDD";
+            menuGuide_PDD.Size = new Size(211, 26);
+            menuGuide_PDD.Text = "Руководство";
+            menuGuide_PDD.Click += MenuGuide_Click;
             // 
             // toolStrip
             // 
-            this.toolStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.btnOpen,
-            this.btnSave,
-            this.toolStripSeparator3,
-            this.btnAdd,
-            this.btnEdit,
-            this.btnDelete,
-            this.toolStripSeparator4,
-            this.btnSearch,
-            this.btnSort,
-            this.toolStripSeparator5,
-            this.btnStats});
-            this.toolStrip.Location = new System.Drawing.Point(0, 24);
-            this.toolStrip.Name = "toolStrip";
-            this.toolStrip.Size = new System.Drawing.Size(1000, 25);
-            this.toolStrip.TabIndex = 1;
-            this.toolStrip.Text = "toolStrip1";
+            toolStrip.ImageScalingSize = new Size(20, 20);
+            toolStrip.Items.AddRange(new ToolStripItem[] { btnOpen_PDD, btnSave_PDD, toolStripSeparator3, btnAdd_PDD, btnEdit_PDD, btnDelete_PDD, toolStripSeparator4, btnSearch_PDD, btnSort_PDD, toolStripSeparator5, btnStats_PDD });
+            toolStrip.Location = new Point(0, 30);
+            toolStrip.Name = "toolStrip";
+            toolStrip.Size = new Size(1333, 27);
+            toolStrip.TabIndex = 1;
+            toolStrip.Text = "toolStrip1";
             // 
-            // btnOpen
+            // btnOpen_PDD
             // 
-            this.btnOpen.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnOpen.Name = "btnOpen";
-            this.btnOpen.Size = new System.Drawing.Size(59, 22);
-            this.btnOpen.Text = "Открыть";
-            this.btnOpen.ToolTipText = "Открыть CSV";
-            this.btnOpen.Click += new System.EventHandler(this.BtnOpen_Click);
+            btnOpen_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnOpen_PDD.Name = "btnOpen_PDD";
+            btnOpen_PDD.Size = new Size(71, 24);
+            btnOpen_PDD.Text = "Открыть";
+            btnOpen_PDD.ToolTipText = "Открыть CSV";
+            btnOpen_PDD.Click += BtnOpen_Click;
             // 
-            // btnSave
+            // btnSave_PDD
             // 
-            this.btnSave.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(70, 22);
-            this.btnSave.Text = "Сохранить";
-            this.btnSave.ToolTipText = "Сохранить CSV";
-            this.btnSave.Click += new System.EventHandler(this.BtnSave_Click);
+            btnSave_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnSave_PDD.Name = "btnSave_PDD";
+            btnSave_PDD.Size = new Size(87, 24);
+            btnSave_PDD.Text = "Сохранить";
+            btnSave_PDD.ToolTipText = "Сохранить CSV";
+            btnSave_PDD.Click += BtnSave_Click;
             // 
             // toolStripSeparator3
             // 
-            this.toolStripSeparator3.Name = "toolStripSeparator3";
-            this.toolStripSeparator3.Size = new System.Drawing.Size(6, 25);
+            toolStripSeparator3.Name = "toolStripSeparator3";
+            toolStripSeparator3.Size = new Size(6, 27);
             // 
-            // btnAdd
+            // btnAdd_PDD
             // 
-            this.btnAdd.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.Size = new System.Drawing.Size(66, 22);
-            this.btnAdd.Text = "Добавить";
-            this.btnAdd.ToolTipText = "Добавить товар";
-            this.btnAdd.Click += new System.EventHandler(this.BtnAdd_Click);
+            btnAdd_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnAdd_PDD.Name = "btnAdd_PDD";
+            btnAdd_PDD.Size = new Size(80, 24);
+            btnAdd_PDD.Text = "Добавить";
+            btnAdd_PDD.ToolTipText = "Добавить товар";
+            btnAdd_PDD.Click += BtnAdd_Click;
             // 
-            // btnEdit
+            // btnEdit_PDD
             // 
-            this.btnEdit.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Size = new System.Drawing.Size(93, 22);
-            this.btnEdit.Text = "Редактировать";
-            this.btnEdit.ToolTipText = "Редактировать товар";
-            this.btnEdit.Click += new System.EventHandler(this.BtnEdit_Click);
+            btnEdit_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnEdit_PDD.Name = "btnEdit_PDD";
+            btnEdit_PDD.Size = new Size(115, 24);
+            btnEdit_PDD.Text = "Редактировать";
+            btnEdit_PDD.ToolTipText = "Редактировать товар";
+            btnEdit_PDD.Click += BtnEdit_Click;
             // 
-            // btnDelete
+            // btnDelete_PDD
             // 
-            this.btnDelete.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(58, 22);
-            this.btnDelete.Text = "Удалить";
-            this.btnDelete.ToolTipText = "Удалить товар";
-            this.btnDelete.Click += new System.EventHandler(this.BtnDelete_Click);
+            btnDelete_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnDelete_PDD.Name = "btnDelete_PDD";
+            btnDelete_PDD.Size = new Size(69, 24);
+            btnDelete_PDD.Text = "Удалить";
+            btnDelete_PDD.ToolTipText = "Удалить товар";
+            btnDelete_PDD.Click += BtnDelete_Click;
             // 
             // toolStripSeparator4
             // 
-            this.toolStripSeparator4.Name = "toolStripSeparator4";
-            this.toolStripSeparator4.Size = new System.Drawing.Size(6, 25);
+            toolStripSeparator4.Name = "toolStripSeparator4";
+            toolStripSeparator4.Size = new Size(6, 27);
             // 
-            // btnSearch
+            // btnSearch_PDD
             // 
-            this.btnSearch.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(49, 22);
-            this.btnSearch.Text = "Поиск";
-            this.btnSearch.ToolTipText = "Поиск товаров";
-            this.btnSearch.Click += new System.EventHandler(this.BtnSearch_Click);
+            btnSearch_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnSearch_PDD.Name = "btnSearch_PDD";
+            btnSearch_PDD.Size = new Size(56, 24);
+            btnSearch_PDD.Text = "Поиск";
+            btnSearch_PDD.ToolTipText = "Поиск товаров";
+            btnSearch_PDD.Click += BtnSearch_Click;
             // 
-            // btnSort
+            // btnSort_PDD
             // 
-            this.btnSort.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnSort.Name = "btnSort";
-            this.btnSort.Size = new System.Drawing.Size(79, 22);
-            this.btnSort.Text = "Сортировка";
-            this.btnSort.ToolTipText = "Сортировка";
-            this.btnSort.Click += new System.EventHandler(this.BtnSort_Click);
+            btnSort_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnSort_PDD.Name = "btnSort_PDD";
+            btnSort_PDD.Size = new Size(96, 24);
+            btnSort_PDD.Text = "Сортировка";
+            btnSort_PDD.ToolTipText = "Сортировка";
+            btnSort_PDD.Click += BtnSort_Click;
             // 
             // toolStripSeparator5
             // 
-            this.toolStripSeparator5.Name = "toolStripSeparator5";
-            this.toolStripSeparator5.Size = new System.Drawing.Size(6, 25);
+            toolStripSeparator5.Name = "toolStripSeparator5";
+            toolStripSeparator5.Size = new Size(6, 27);
             // 
-            // btnStats
+            // btnStats_PDD
             // 
-            this.btnStats.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Text;
-            this.btnStats.Name = "btnStats";
-            this.btnStats.Size = new System.Drawing.Size(75, 22);
-            this.btnStats.Text = "Статистика";
-            this.btnStats.ToolTipText = "Статистика";
-            this.btnStats.Click += new System.EventHandler(this.BtnStats_Click);
+            btnStats_PDD.DisplayStyle = ToolStripItemDisplayStyle.Text;
+            btnStats_PDD.Name = "btnStats_PDD";
+            btnStats_PDD.Size = new Size(88, 24);
+            btnStats_PDD.Text = "Статистика";
+            btnStats_PDD.ToolTipText = "Статистика";
+            btnStats_PDD.Click += BtnStats_Click;
             // 
-            // dataGridViewProducts
+            // dataGridViewProducts_PDD
             // 
-            this.dataGridViewProducts.AllowUserToAddRows = false;
-            this.dataGridViewProducts.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dataGridViewProducts.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridViewProducts.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.colCode,
-            this.colName,
-            this.colQuantity,
-            this.colPrice,
-            this.colDesc});
-            this.dataGridViewProducts.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridViewProducts.Location = new System.Drawing.Point(0, 49);
-            this.dataGridViewProducts.Name = "dataGridViewProducts";
-            this.dataGridViewProducts.ReadOnly = true;
-            this.dataGridViewProducts.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridViewProducts.Size = new System.Drawing.Size(1000, 502);
-            this.dataGridViewProducts.TabIndex = 2;
+            dataGridViewProducts_PDD.AllowUserToAddRows = false;
+            dataGridViewProducts_PDD.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewProducts_PDD.BackgroundColor = SystemColors.AppWorkspace;
+            dataGridViewProducts_PDD.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewProducts_PDD.Columns.AddRange(new DataGridViewColumn[] { colCode, colName, colQuantity, colPrice, colDesc });
+            dataGridViewProducts_PDD.Dock = DockStyle.Fill;
+            dataGridViewProducts_PDD.Location = new Point(0, 57);
+            dataGridViewProducts_PDD.Margin = new Padding(4, 5, 4, 5);
+            dataGridViewProducts_PDD.Name = "dataGridViewProducts_PDD";
+            dataGridViewProducts_PDD.ReadOnly = true;
+            dataGridViewProducts_PDD.RowHeadersWidth = 51;
+            dataGridViewProducts_PDD.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dataGridViewProducts_PDD.Size = new Size(1333, 799);
+            dataGridViewProducts_PDD.TabIndex = 2;
             // 
             // colCode
             // 
-            this.colCode.HeaderText = "Код";
-            this.colCode.Name = "colCode";
-            this.colCode.ReadOnly = true;
+            colCode.HeaderText = "Код";
+            colCode.MinimumWidth = 6;
+            colCode.Name = "colCode";
+            colCode.ReadOnly = true;
             // 
             // colName
             // 
-            this.colName.HeaderText = "Название";
-            this.colName.Name = "colName";
-            this.colName.ReadOnly = true;
+            colName.HeaderText = "Название";
+            colName.MinimumWidth = 6;
+            colName.Name = "colName";
+            colName.ReadOnly = true;
             // 
             // colQuantity
             // 
-            this.colQuantity.HeaderText = "Количество";
-            this.colQuantity.Name = "colQuantity";
-            this.colQuantity.ReadOnly = true;
+            colQuantity.HeaderText = "Количество";
+            colQuantity.MinimumWidth = 6;
+            colQuantity.Name = "colQuantity";
+            colQuantity.ReadOnly = true;
             // 
             // colPrice
             // 
-            this.colPrice.HeaderText = "Цена";
-            this.colPrice.Name = "colPrice";
-            this.colPrice.ReadOnly = true;
+            colPrice.HeaderText = "Цена";
+            colPrice.MinimumWidth = 6;
+            colPrice.Name = "colPrice";
+            colPrice.ReadOnly = true;
             // 
             // colDesc
             // 
-            this.colDesc.HeaderText = "Описание";
-            this.colDesc.Name = "colDesc";
-            this.colDesc.ReadOnly = true;
+            colDesc.HeaderText = "Описание";
+            colDesc.MinimumWidth = 6;
+            colDesc.Name = "colDesc";
+            colDesc.ReadOnly = true;
             // 
             // statusStrip
             // 
-            this.statusStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.statusLabelInfo,
-            this.statusLabelStats});
-            this.statusStrip.Location = new System.Drawing.Point(0, 551);
-            this.statusStrip.Name = "statusStrip";
-            this.statusStrip.Size = new System.Drawing.Size(1000, 22);
-            this.statusStrip.TabIndex = 3;
-            this.statusStrip.Text = "statusStrip1";
+            statusStrip.ImageScalingSize = new Size(20, 20);
+            statusStrip.Items.AddRange(new ToolStripItem[] { statusLabelInfo, statusLabelStats });
+            statusStrip.Location = new Point(0, 856);
+            statusStrip.Name = "statusStrip";
+            statusStrip.Padding = new Padding(1, 0, 19, 0);
+            statusStrip.Size = new Size(1333, 26);
+            statusStrip.TabIndex = 3;
+            statusStrip.Text = "statusStrip1";
             // 
             // statusLabelInfo
             // 
-            this.statusLabelInfo.Name = "statusLabelInfo";
-            this.statusLabelInfo.Size = new System.Drawing.Size(46, 17);
-            this.statusLabelInfo.Text = "Готово";
+            statusLabelInfo.Name = "statusLabelInfo";
+            statusLabelInfo.Size = new Size(57, 20);
+            statusLabelInfo.Text = "Готово";
             // 
             // statusLabelStats
             // 
-            this.statusLabelStats.Name = "statusLabelStats";
-            this.statusLabelStats.Size = new System.Drawing.Size(949, 17);
-            this.statusLabelStats.Spring = true;
-            this.statusLabelStats.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            statusLabelStats.Name = "statusLabelStats";
+            statusLabelStats.Size = new Size(1256, 20);
+            statusLabelStats.Spring = true;
+            statusLabelStats.TextAlign = ContentAlignment.MiddleRight;
             // 
             // FormMain
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1000, 573);
-            this.Controls.Add(this.dataGridViewProducts);
-            this.Controls.Add(this.statusStrip);
-            this.Controls.Add(this.toolStrip);
-            this.Controls.Add(this.menuStrip);
-            this.MainMenuStrip = this.menuStrip;
-            this.MinimumSize = new System.Drawing.Size(800, 500);
-            this.Name = "FormMain";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Оптовая база - Управление товарами";
-            this.menuStrip.ResumeLayout(false);
-            this.menuStrip.PerformLayout();
-            this.toolStrip.ResumeLayout(false);
-            this.toolStrip.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewProducts)).EndInit();
-            this.statusStrip.ResumeLayout(false);
-            this.statusStrip.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.Control;
+            ClientSize = new Size(1333, 882);
+            Controls.Add(dataGridViewProducts_PDD);
+            Controls.Add(statusStrip);
+            Controls.Add(toolStrip);
+            Controls.Add(menuStrip);
+            MainMenuStrip = menuStrip;
+            Margin = new Padding(4, 5, 4, 5);
+            MinimumSize = new Size(1061, 744);
+            Name = "FormMain";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Оптовая база - Управление товарами";
+            menuStrip.ResumeLayout(false);
+            menuStrip.PerformLayout();
+            toolStrip.ResumeLayout(false);
+            toolStrip.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewProducts_PDD).EndInit();
+            statusStrip.ResumeLayout(false);
+            statusStrip.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
 
 
         private System.Windows.Forms.MenuStrip menuStrip;
-        private System.Windows.Forms.ToolStripMenuItem fileToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem menuOpen;
-        private System.Windows.Forms.ToolStripMenuItem menuSave;
+        private System.Windows.Forms.ToolStripMenuItem fileToolStripMenuItem_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuOpen_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuSave_PDD;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
-        private System.Windows.Forms.ToolStripMenuItem menuExit;
-        private System.Windows.Forms.ToolStripMenuItem productsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem menuAdd;
-        private System.Windows.Forms.ToolStripMenuItem menuEdit;
-        private System.Windows.Forms.ToolStripMenuItem menuDelete;
+        private System.Windows.Forms.ToolStripMenuItem menuExit_PDD;
+        private System.Windows.Forms.ToolStripMenuItem productsToolStripMenuItem_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuAdd_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuEdit_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuDelete_PDD;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
-        private System.Windows.Forms.ToolStripMenuItem menuSearch;
-        private System.Windows.Forms.ToolStripMenuItem menuSort;
-        private System.Windows.Forms.ToolStripMenuItem statsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem menuStats;
-        private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem menuAbout;
-        private System.Windows.Forms.ToolStripMenuItem menuGuide;
+        private System.Windows.Forms.ToolStripMenuItem menuSearch_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuSort_PDD;
+        private System.Windows.Forms.ToolStripMenuItem statsToolStripMenuItem_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuStats_PDD;
+        private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuAbout_PDD;
+        private System.Windows.Forms.ToolStripMenuItem menuGuide_PDD;
         private System.Windows.Forms.ToolStrip toolStrip;
-        private System.Windows.Forms.ToolStripButton btnOpen;
-        private System.Windows.Forms.ToolStripButton btnSave;
+        private System.Windows.Forms.ToolStripButton btnOpen_PDD;
+        private System.Windows.Forms.ToolStripButton btnSave_PDD;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator3;
-        private System.Windows.Forms.ToolStripButton btnAdd;
-        private System.Windows.Forms.ToolStripButton btnEdit;
-        private System.Windows.Forms.ToolStripButton btnDelete;
+        private System.Windows.Forms.ToolStripButton btnAdd_PDD;
+        private System.Windows.Forms.ToolStripButton btnEdit_PDD;
+        private System.Windows.Forms.ToolStripButton btnDelete_PDD;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
-        private System.Windows.Forms.ToolStripButton btnSearch;
-        private System.Windows.Forms.ToolStripButton btnSort;
+        private System.Windows.Forms.ToolStripButton btnSearch_PDD;
+        private System.Windows.Forms.ToolStripButton btnSort_PDD;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
-        private System.Windows.Forms.ToolStripButton btnStats;
-        private System.Windows.Forms.DataGridView dataGridViewProducts;
+        private System.Windows.Forms.ToolStripButton btnStats_PDD;
+        private System.Windows.Forms.DataGridView dataGridViewProducts_PDD;
         private System.Windows.Forms.DataGridViewTextBoxColumn colCode;
         private System.Windows.Forms.DataGridViewTextBoxColumn colName;
         private System.Windows.Forms.DataGridViewTextBoxColumn colQuantity;

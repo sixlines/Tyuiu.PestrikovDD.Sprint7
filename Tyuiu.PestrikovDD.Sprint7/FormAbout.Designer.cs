@@ -30,7 +30,7 @@
         {
             labelTitle = new Label();
             labelInfo = new Label();
-            buttonOK = new Button();
+            buttonOK_PDD = new Button();
             pictureBox1 = new PictureBox();
             labelVersion = new Label();
             labelAuthor = new Label();
@@ -57,16 +57,16 @@
             labelInfo.TabIndex = 1;
             labelInfo.Text = "Программа для управления товарами на оптовой базе. Позволяет добавлять, редактировать, удалять товары, а также выполнять поиск и сортировку.";
             // 
-            // buttonOK
+            // buttonOK_PDD
             // 
-            buttonOK.Location = new Point(393, 308);
-            buttonOK.Margin = new Padding(4, 5, 4, 5);
-            buttonOK.Name = "buttonOK";
-            buttonOK.Size = new Size(100, 46);
-            buttonOK.TabIndex = 2;
-            buttonOK.Text = "OK";
-            buttonOK.UseVisualStyleBackColor = true;
-            buttonOK.Click += ButtonOK_Click;
+            buttonOK_PDD.Location = new Point(393, 308);
+            buttonOK_PDD.Margin = new Padding(4, 5, 4, 5);
+            buttonOK_PDD.Name = "buttonOK_PDD";
+            buttonOK_PDD.Size = new Size(100, 46);
+            buttonOK_PDD.TabIndex = 2;
+            buttonOK_PDD.Text = "OK";
+            buttonOK_PDD.UseVisualStyleBackColor = true;
+            buttonOK_PDD.Click += ButtonOK_Click;
             // 
             // pictureBox1
             // 
@@ -100,14 +100,14 @@
             // 
             // FormAbout_PDD
             // 
-            AcceptButton = buttonOK;
+            AcceptButton = buttonOK_PDD;
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(732, 385);
             Controls.Add(labelAuthor);
             Controls.Add(labelVersion);
             Controls.Add(pictureBox1);
-            Controls.Add(buttonOK);
+            Controls.Add(buttonOK_PDD);
             Controls.Add(labelInfo);
             Controls.Add(labelTitle);
             FormBorderStyle = FormBorderStyle.FixedDialog;
@@ -127,7 +127,7 @@
 
         private System.Windows.Forms.Label labelTitle;
         private System.Windows.Forms.Label labelInfo;
-        private System.Windows.Forms.Button buttonOK;
+        private System.Windows.Forms.Button buttonOK_PDD;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label labelVersion;
         private System.Windows.Forms.Label labelAuthor;

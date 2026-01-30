@@ -12,8 +12,13 @@ namespace Tyuiu.PestrikovDD.Sprint7
         private TextBox textBoxQuantity;
         private TextBox textBoxPrice;
         private TextBox textBoxDescription;
-        private Button buttonOK;
-        private Button buttonCancel;
+        private Button buttonOK_PDD;
+        private Label labelCode;
+        private Label labelName;
+        private Label labelQuantity;
+        private Label labelPrice;
+        private Label labelDescription;
+        private Button buttonCancel_PDD;
 
         public FormProductEdit_PDD(DataService.Product_PDD? existingProduct = null)
         {
@@ -32,79 +37,134 @@ namespace Tyuiu.PestrikovDD.Sprint7
 
         private void InitializeComponent()
         {
-            this.textBoxCode = new System.Windows.Forms.TextBox();
-            this.textBoxName = new System.Windows.Forms.TextBox();
-            this.textBoxQuantity = new System.Windows.Forms.TextBox();
-            this.textBoxPrice = new System.Windows.Forms.TextBox();
-            this.textBoxDescription = new System.Windows.Forms.TextBox();
-            this.buttonOK = new System.Windows.Forms.Button();
-            this.buttonCancel = new System.Windows.Forms.Button();
-            this.SuspendLayout();
-
-            // Labels
-            var labelCode = new Label { Text = "Код:", Location = new System.Drawing.Point(20, 20), Size = new System.Drawing.Size(80, 25) };
-            var labelName = new Label { Text = "Название:", Location = new System.Drawing.Point(20, 60), Size = new System.Drawing.Size(80, 25) };
-            var labelQuantity = new Label { Text = "Количество:", Location = new System.Drawing.Point(20, 100), Size = new System.Drawing.Size(80, 25) };
-            var labelPrice = new Label { Text = "Цена:", Location = new System.Drawing.Point(20, 140), Size = new System.Drawing.Size(80, 25) };
-            var labelDescription = new Label { Text = "Описание:", Location = new System.Drawing.Point(20, 180), Size = new System.Drawing.Size(80, 25) };
-
-            // TextBoxes
-            this.textBoxCode.Location = new System.Drawing.Point(120, 20);
-            this.textBoxCode.Size = new System.Drawing.Size(200, 25);
-            this.textBoxCode.Name = "textBoxCode";
-
-            this.textBoxName.Location = new System.Drawing.Point(120, 60);
-            this.textBoxName.Size = new System.Drawing.Size(200, 25);
-            this.textBoxName.Name = "textBoxName";
-
-            this.textBoxQuantity.Location = new System.Drawing.Point(120, 100);
-            this.textBoxQuantity.Size = new System.Drawing.Size(200, 25);
-            this.textBoxQuantity.Name = "textBoxQuantity";
-
-            this.textBoxPrice.Location = new System.Drawing.Point(120, 140);
-            this.textBoxPrice.Size = new System.Drawing.Size(200, 25);
-            this.textBoxPrice.Name = "textBoxPrice";
-
-            this.textBoxDescription.Location = new System.Drawing.Point(120, 180);
-            this.textBoxDescription.Size = new System.Drawing.Size(200, 60);
-            this.textBoxDescription.Multiline = true;
-            this.textBoxDescription.Name = "textBoxDescription";
-
-            // Buttons
-            this.buttonOK.Text = "OK";
-            this.buttonOK.Location = new System.Drawing.Point(120, 260);
-            this.buttonOK.Size = new System.Drawing.Size(75, 30);
-            this.buttonOK.DialogResult = DialogResult.OK;
-            this.buttonOK.Click += ButtonOK_Click;
-
-            this.buttonCancel.Text = "Отмена";
-            this.buttonCancel.Location = new System.Drawing.Point(210, 260);
-            this.buttonCancel.Size = new System.Drawing.Size(75, 30);
-            this.buttonCancel.DialogResult = DialogResult.Cancel;
-
-            // Form
-            this.Text = "Редактирование товара";
-            this.ClientSize = new System.Drawing.Size(350, 310);
-            this.FormBorderStyle = FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.StartPosition = FormStartPosition.CenterParent;
-
-            // Add controls
-            this.Controls.Add(labelCode);
-            this.Controls.Add(this.textBoxCode);
-            this.Controls.Add(labelName);
-            this.Controls.Add(this.textBoxName);
-            this.Controls.Add(labelQuantity);
-            this.Controls.Add(this.textBoxQuantity);
-            this.Controls.Add(labelPrice);
-            this.Controls.Add(this.textBoxPrice);
-            this.Controls.Add(labelDescription);
-            this.Controls.Add(this.textBoxDescription);
-            this.Controls.Add(this.buttonOK);
-            this.Controls.Add(this.buttonCancel);
-
-            this.ResumeLayout(false);
+            textBoxCode = new TextBox();
+            textBoxName = new TextBox();
+            textBoxQuantity = new TextBox();
+            textBoxPrice = new TextBox();
+            textBoxDescription = new TextBox();
+            buttonOK_PDD = new Button();
+            buttonCancel_PDD = new Button();
+            labelCode = new Label();
+            labelName = new Label();
+            labelQuantity = new Label();
+            labelPrice = new Label();
+            labelDescription = new Label();
+            SuspendLayout();
+            // 
+            // textBoxCode
+            // 
+            textBoxCode.Location = new Point(120, 20);
+            textBoxCode.Name = "textBoxCode";
+            textBoxCode.Size = new Size(200, 27);
+            textBoxCode.TabIndex = 1;
+            // 
+            // textBoxName
+            // 
+            textBoxName.Location = new Point(120, 60);
+            textBoxName.Name = "textBoxName";
+            textBoxName.Size = new Size(200, 27);
+            textBoxName.TabIndex = 3;
+            // 
+            // textBoxQuantity
+            // 
+            textBoxQuantity.Location = new Point(120, 100);
+            textBoxQuantity.Name = "textBoxQuantity";
+            textBoxQuantity.Size = new Size(200, 27);
+            textBoxQuantity.TabIndex = 5;
+            // 
+            // textBoxPrice
+            // 
+            textBoxPrice.Location = new Point(120, 140);
+            textBoxPrice.Name = "textBoxPrice";
+            textBoxPrice.Size = new Size(200, 27);
+            textBoxPrice.TabIndex = 7;
+            // 
+            // textBoxDescription
+            // 
+            textBoxDescription.Location = new Point(120, 180);
+            textBoxDescription.Multiline = true;
+            textBoxDescription.Name = "textBoxDescription";
+            textBoxDescription.Size = new Size(200, 60);
+            textBoxDescription.TabIndex = 9;
+            // 
+            // buttonOK_PDD
+            // 
+            buttonOK_PDD.DialogResult = DialogResult.OK;
+            buttonOK_PDD.FlatStyle = FlatStyle.System;
+            buttonOK_PDD.Location = new Point(120, 260);
+            buttonOK_PDD.Name = "buttonOK_PDD";
+            buttonOK_PDD.Size = new Size(75, 30);
+            buttonOK_PDD.TabIndex = 10;
+            buttonOK_PDD.Text = "OK";
+            buttonOK_PDD.Click += ButtonOK_Click;
+            // 
+            // buttonCancel_PDD
+            // 
+            buttonCancel_PDD.DialogResult = DialogResult.Cancel;
+            buttonCancel_PDD.Location = new Point(210, 260);
+            buttonCancel_PDD.Name = "buttonCancel_PDD";
+            buttonCancel_PDD.Size = new Size(75, 30);
+            buttonCancel_PDD.TabIndex = 11;
+            buttonCancel_PDD.Text = "Отмена";
+            // 
+            // labelCode
+            // 
+            labelCode.Location = new Point(0, 0);
+            labelCode.Name = "labelCode";
+            labelCode.Size = new Size(100, 23);
+            labelCode.TabIndex = 0;
+            // 
+            // labelName
+            // 
+            labelName.Location = new Point(0, 0);
+            labelName.Name = "labelName";
+            labelName.Size = new Size(100, 23);
+            labelName.TabIndex = 2;
+            // 
+            // labelQuantity
+            // 
+            labelQuantity.Location = new Point(0, 0);
+            labelQuantity.Name = "labelQuantity";
+            labelQuantity.Size = new Size(100, 23);
+            labelQuantity.TabIndex = 4;
+            // 
+            // labelPrice
+            // 
+            labelPrice.Location = new Point(0, 0);
+            labelPrice.Name = "labelPrice";
+            labelPrice.Size = new Size(100, 23);
+            labelPrice.TabIndex = 6;
+            // 
+            // labelDescription
+            // 
+            labelDescription.Location = new Point(0, 0);
+            labelDescription.Name = "labelDescription";
+            labelDescription.Size = new Size(100, 23);
+            labelDescription.TabIndex = 8;
+            // 
+            // FormProductEdit_PDD
+            // 
+            ClientSize = new Size(350, 310);
+            Controls.Add(labelCode);
+            Controls.Add(textBoxCode);
+            Controls.Add(labelName);
+            Controls.Add(textBoxName);
+            Controls.Add(labelQuantity);
+            Controls.Add(textBoxQuantity);
+            Controls.Add(labelPrice);
+            Controls.Add(textBoxPrice);
+            Controls.Add(labelDescription);
+            Controls.Add(textBoxDescription);
+            Controls.Add(buttonOK_PDD);
+            Controls.Add(buttonCancel_PDD);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "FormProductEdit_PDD";
+            StartPosition = FormStartPosition.CenterParent;
+            Text = "Редактирование товара";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         private void LoadProductData()
